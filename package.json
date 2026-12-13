@@ -1,6 +1,11 @@
 {
     "name": "@fleetbase/storefront-app",
     "version": "0.1.6",
+    "fleetbase": {
+        "requires": {
+            "fleetbase": "0.7.65"
+        }
+    },
     "private": true,
     "scripts": {
         "android": "react-native run-android",
